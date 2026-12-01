@@ -1,5 +1,7 @@
 # 车辆维修原理知识库 · Vehicle Repair Principles
 
+> 📚 本系列收录于《高性价比人生指南》总目录 → [HowToLiveBetter](https://github.com/Ezra-Zhao/HowToLiveBetter)
+
 > 吸取百家之所长，集大成于一处。
 > 把 7 个优质汽车视频 / 频道的核心观点，用自己的话重写成一套**能直接拿去学的完整知识体系**——不是链接堆砌，是从原理讲到实操的系统笔记。
 
